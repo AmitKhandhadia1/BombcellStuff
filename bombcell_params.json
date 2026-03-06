@@ -1,0 +1,17 @@
+ {
+    "Ferret": "F2406_Chevre",
+
+    "name": "25_06_25_g0_imec1",
+    
+    "ks_dir": "F:/Python/SpikeSortingResults/20250625_imec1/sorter_output", 
+    
+    "raw_file": "F:/F2406_Chevre/F2406_chevre_250625_am_g0/F2406_chevre_250625_am_g0_imec1/F2406_chevre_250625_am_g0_t0.imec1.ap.bin",
+
+    "meta_file": "F:/F2406_Chevre/F2406_chevre_250625_am_g0/F2406_chevre_250625_am_g0_imec1/F2406_chevre_250625_am_g0_t0.imec1.ap.meta",
+
+    "base_folder": "F:/F2406_Chevre/F2406_chevre_250625_am_g0/",
+
+    "raster_dir": "F:/Python/SpikeSortingResults/20250625_imec1/sorter_output/rasters/",
+    
+    "save_path": "F:/Python/SpikeSortingResults/20250625_imec1/sorter_output/bombcelltest"
+    }
